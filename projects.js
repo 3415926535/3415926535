@@ -2,10 +2,12 @@
 const PROJECTS = [
   { title: "Grit", description: "An alternative document writing application engrained with the word of God.",
     live: "Grit/index.html", repo: "https://github.com/yourusername/first-project", color: "#6b2d2d" },
-  { title: "Weather App", description: "Shows the forecast for any city.",
+  { title: "Matching Card Game", description: "Match the correct cards.",
     live: "", repo: "https://github.com/yourusername/weather-app", color: "#2d4a3a" },
   { title: "Tic Tac Toe", description: "A classic game built in JavaScript.",
     live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#3a2d5c" }
+  { title: "Image Slider", description: "A picture by picture slideshow.",
+    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#4a2d5c" }
 ];
 const SETTINGS = {
   name: "Allison Dubinkov",
