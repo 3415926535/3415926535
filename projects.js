@@ -5,9 +5,9 @@ const PROJECTS = [
   { title: "Matching Card Game", description: "Match the correct cards.",
     live: "", repo: "https://github.com/yourusername/weather-app", color: "#2d4a3a" },
   { title: "Tic Tac Toe", description: "A classic game built in JavaScript.",
-    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#3a2d5c" }
+    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#3a2d5c" },
   { title: "Image Slider", description: "A picture by picture slideshow.",
-    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#4a2d5c" }
+    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#4a2d5c" },
 ];
 const SETTINGS = {
   name: "Allison Dubinkov",
