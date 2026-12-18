@@ -13,7 +13,7 @@ const PROJECTS = [
     { title: "Burger Order", description: "A place to order a burger",
     live: "", repo: "https://github.com/3415926535/burger-app", color: "#5a3d5c" },
    { title: "To Do list", description: "A list of things not to forget.",
-    live: "", repo: "https://github.com/3415926535/to-do-app", color: "#5a3d5c" },
+    live: "", repo: "https://github.com/3415926535/to-do-app", color: "#FFD166" },
 ];
 const SETTINGS = {
   name: "Allison Dubinkov",
