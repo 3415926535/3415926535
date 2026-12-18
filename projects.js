@@ -1,13 +1,13 @@
 // ADD YOUR PROJECTS HERE. Copy one block, paste it below, edit it. That's it.
 const PROJECTS = [
   { title: "Grit", description: "An alternative document writing application engrained with the word of God.",
-    live: "Grit/index.html", repo: "https://github.com/yourusername/first-project", color: "#6b2d2d" },
+    live: "Grit/index.html", repo: "https://github.com/3415926535/personal project", color: "#6b2d2d" },
   { title: "Matching Card Game", description: "Match the correct cards.",
-    live: "", repo: "https://github.com/yourusername/weather-app", color: "#2d4a3a" },
+    live: "", repo: "https://github.com/3415926535/card-game", color: "#2d4a3a" },
   { title: "Tic Tac Toe", description: "A classic game built in JavaScript.",
-    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#3a2d5c" },
+    live: "", repo: "https://github.com/3415926535/tic-tac-toe", color: "#3a2d5c" },
   { title: "Image Slider", description: "A picture by picture slideshow.",
-    live: "", repo: "https://github.com/yourusername/tic-tac-toe", color: "#4a2d5c" },
+    live: "", repo: "https://github.com/3415926535/tic-tac-toe", color: "#4a2d5c" },
 ];
 const SETTINGS = {
   name: "Allison Dubinkov",
