@@ -8,6 +8,8 @@ const PROJECTS = [
     live: "", repo: "https://github.com/3415926535/tic-tac-toe", color: "#3a2d5c" },
   { title: "Image Slider", description: "A picture by picture slideshow.",
     live: "", repo: "https://github.com/3415926535/tic-tac-toe", color: "#4a2d5c" },
+  { title: "Hangman", description: "A hangman game with easy and fun atmosphere.",
+    live: "", repo: "https://github.com/3415926535/hangman", color: "#6a2d5c" },
 ];
 const SETTINGS = {
   name: "Allison Dubinkov",
