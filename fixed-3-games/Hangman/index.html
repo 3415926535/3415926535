@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangman</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><div class="wrap">
+<h1>Hangman</h1><div class="rule"></div><p class="sub">Guess the word. You get 5 wrong guesses.</p>
+
+<div class="card"><svg id="gallows" viewBox="0 0 200 220" width="200" height="220" aria-label="Hangman drawing">
+<g stroke="#2a1a0d" stroke-width="4" fill="none" stroke-linecap="round">
+<line x1="20" y1="205" x2="140" y2="205"/><line x1="50" y1="205" x2="50" y2="15"/><line x1="50" y1="15" x2="130" y2="15"/><line x1="130" y1="15" x2="130" y2="40"/>
+<g id="p1" style="display:none"><circle cx="130" cy="58" r="18"/><line x1="130" y1="76" x2="130" y2="135"/></g>
+<line id="p2" style="display:none" x1="130" y1="90" x2="105" y2="115"/>
+<line id="p3" style="display:none" x1="130" y1="90" x2="155" y2="115"/>
+<line id="p4" style="display:none" x1="130" y1="135" x2="108" y2="175"/>
+<line id="p5" style="display:none" x1="130" y1="135" x2="152" y2="175"/>
+</g>
+<g id="sad" style="display:none" stroke="#6b2d2d" stroke-width="2.5" fill="none" stroke-linecap="round"><line x1="122" y1="52" x2="126" y2="56"/><line x1="126" y1="52" x2="122" y2="56"/><line x1="134" y1="52" x2="138" y2="56"/><line x1="138" y1="52" x2="134" y2="56"/><path d="M122 68 Q130 61 138 68"/></g>
+<g id="happy" style="display:none" stroke="#2d4a3a" stroke-width="2.5" fill="none" stroke-linecap="round"><circle cx="124" cy="54" r="1" /><circle cx="136" cy="54" r="1"/><path d="M122 62 Q130 70 138 62"/></g>
+</svg><p id="hint"></p><p id="word"></p><div id="keys"></div><p id="msg"></p><button id="reset">New word</button></div>
+</div><script src="script.js"></script></body></html>

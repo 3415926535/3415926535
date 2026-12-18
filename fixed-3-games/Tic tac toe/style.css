@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+:root{--accent:#3a2d5c;--cream:#f5eddb;--ink:#2a1a0d}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--cream),#e8dcc0);display:flex;justify-content:center;padding:32px 16px}
+.wrap{width:min(560px,100%);text-align:center}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.2rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.rule{width:56px;height:2px;background:var(--accent);margin:0 auto 14px}
+p.sub{margin:0 0 22px;color:#6b5a45}
+button{font:inherit;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:#fff;padding:9px 18px;border-radius:4px;transition:transform .2s,opacity .2s}
+button:hover{transform:translateY(-2px);opacity:.9}
+button.ghost{background:none;color:var(--accent)}
+.card{background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px #0002}
+@media(max-width:480px){h1{font-size:1.7rem}}
+#board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.cell{aspect-ratio:1;font-size:2.6rem;background:#f5eddb;color:var(--accent);border:2px solid var(--accent);padding:0}
